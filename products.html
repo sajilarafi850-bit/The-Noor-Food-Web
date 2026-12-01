@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Products · Noor Foods</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="common.js" defer></script>
+    <script src="products.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Noor Foods</h1>
+      <p>Fresh groceries, delivered.</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="products.html" class="active" aria-current="page">Products</a></li>
+        <li><a href="orders.html">Orders</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <h2 id="page-title">Products</h2>
+      <p class="page-intro">
+        <a href="https://wa.me/923001234567">Order on WhatsApp</a>
+      </p>
+
+      <form id="product-form" class="add-form product-form">
+  <h3 id="form-title">Add a product</h3>
+
+  <div class="field">
+    <label for="product-name">Name</label>
+    <input id="product-name" type="text" minlength="2" required>
+  </div>
+
+  <div class="field">
+    <label for="product-sku">SKU</label>
+    <input id="product-sku" type="text" minlength="3" required>
+  </div>
+
+  <div class="field">
+    <label for="product-category">Category</label>
+    <select id="product-category" required></select>
+  </div>
+
+  <div class="field">
+    <label for="product-supplier">Supplier</label>
+    <select id="product-supplier" required></select>
+  </div>
+
+  <div class="field">
+    <label for="product-price">Price (Rs)</label>
+    <input id="product-price" type="number" min="0.01" step="0.01" required>
+  </div>
+
+  <div class="field">
+    <label for="product-stock">Stock</label>
+    <input id="product-stock" type="number" min="0" step="1" value="0" required>
+  </div>
+
+  <div class="field">
+    <label for="product-image">Image link</label>
+    <input id="product-image" type="text" placeholder="/images/1.jpg (optional)">
+  </div>
+
+  <label for="product-discontinued" id="discontinued-label" hidden>
+    <input id="product-discontinued" type="checkbox"> No longer sold
+  </label>
+
+  <div class="form-buttons">
+    <button type="submit" id="product-save">Add product</button>
+    <button type="button" id="product-cancel" hidden>Cancel</button>
+  </div>
+</form>
+      <p id="form-message" class="message" role="status"></p>
+
+      <ul id="category-filter"></ul>
+      <p id="message" class="message"></p>
+      <ul id="product-list"></ul>
+    </main>
+
+    <footer>
+      <p>Noor Foods · Groceries delivered to your door</p>
+    </footer>
+  </body>
+</html>
